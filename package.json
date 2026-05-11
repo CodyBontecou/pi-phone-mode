@@ -1,0 +1,36 @@
+{
+  "name": "pi-phone-mode",
+  "version": "0.1.0",
+  "description": "Compact Pi coding-agent theme and extension for phone + tmux + mosh workflows.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "tmux",
+    "mosh",
+    "mobile",
+    "theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodyBontecou/pi-phone-mode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodyBontecou/pi-phone-mode/issues"
+  },
+  "homepage": "https://github.com/CodyBontecou/pi-phone-mode#readme",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/phone-mode.ts"
+    ],
+    "themes": [
+      "./themes/phone-tmux-compact.json"
+    ],
+    "image": "https://imghost.isolated.tech/841b7063.jpg"
+  }
+}
